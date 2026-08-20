@@ -1,0 +1,85 @@
+/* General page styling */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 20px;
+  background: linear-gradient(135deg, #f0f4ff, #e6f7ff);
+  color: #333;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Header */
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* Textarea */
+textarea {
+  width: 100%;
+  max-width: 100%;   /* Prevent overflow */
+  box-sizing: border-box; /* Include padding/border in width */
+  height: 150px;
+  margin-bottom: 15px;
+  padding: 12px;
+  border: 2px solid #3498db;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: #ffffff;
+  transition: box-shadow 0.3s ease;
+}
+
+textarea:focus {
+  outline: none;
+  box-shadow: 0 0 8px rgba(52, 152, 219, 0.6);
+}
+
+/* Button */
+button {
+  padding: 12px 24px;
+  background: #3498db;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: #2980b9;
+  transform: scale(1.05);
+}
+
+/* Flashcards container */
+#flashcards {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+/* Individual flashcard */
+.flashcard {
+  background: #ffffff;
+  border: 2px solid #3498db;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.flashcard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* Alternating colors */
+.flashcard:nth-child(odd) {
+  border-color: #9b59b6;
+}
+
+.flashcard:nth-child(even) {
+  border-color: #e67e22;
+}
