@@ -18,4 +18,4 @@ An AI-powered web app that generates flashcards (Q&A format) from any text input
 ## ⚙️ Setup
 1. Clone repo:
    ```bash
-   git clone https://github.com/mahmutimsirovic/ai-flashcard-generator.git
+   git clone https://github.com/mahmutimsirovic/ai-flashcard-gen.git
